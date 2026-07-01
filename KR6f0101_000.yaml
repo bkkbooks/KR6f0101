@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6f0101/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 無量壽經優婆提舍願生偈註
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T40/T40n1819.xml
+    old_id: T40n1819
+hash: sha256:ef1a63095fb336ae3f7c644620b55d45c6cb82e2bbd47ab2a0ddcece2d98093f

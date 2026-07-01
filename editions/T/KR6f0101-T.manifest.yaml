@@ -1,0 +1,54 @@
+canonical_identifier: bkk:krp/KR6f0101/T/v1
+canonical_location: https://kanripo.org/bkk/KR6f0101/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 無量壽經優婆提舍願生偈註
+  identifiers:
+    krp: KR6f0101
+    cbeta: T40n1819
+    cbeta_old_id: T40n1819
+    authorityid: CA0003294
+    json_key: T1819
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T40/T40n1819.xml
+    old_id: T40n1819
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6f0101_000-T.yaml, hash: 'sha256:ef1a63095fb336ae3f7c644620b55d45c6cb82e2bbd47ab2a0ddcece2d98093f'}
+  - {seq: 1, filename: KR6f0101_001-T.yaml, hash: 'sha256:29277b2a76246c8e4359f88a6dae0bd480e31f420a0c1d64e513230f5c949742'}
+  - {seq: 2, filename: KR6f0101_002-T.yaml, hash: 'sha256:e0ab90d9aff93848081accbf6f465ca5633cc9853bbf6638159a4058496eea13'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6f0101_000-T.markers.yaml, hash: 'sha256:1855f733936fc5f002cf053206f549479a071a14b6891347a02d5175398d4ae8'}
+  - {seq: 1, role: markers, filename: assets/KR6f0101_001-T.markers.yaml, hash: 'sha256:93423cd90c7a2d61f1fb2e3f2a8db02d89ad780363426995339adc3f493f5162'}
+  - {seq: 2, role: markers, filename: assets/KR6f0101_002-T.markers.yaml, hash: 'sha256:cc461d4a067cfc65185126498408c7afda63f5cd23a7d5cbe524f2ad9c6b4e9a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6f0101_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 11966
+  label: '無量壽經優婆提舍願生偈
+
+    婆藪槃頭菩薩造并註卷上'
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6f0101_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 13012
+  label: '無量壽經優婆提舍願生偈
+
+    婆藪槃頭菩薩造并註卷下'
+  type: juan
+  level: 1
+hash: sha256:a823687d41a8b8d2baefc47de3bcbabaf1d62c445fc874caccad00b999b8b6af
